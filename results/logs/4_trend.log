@@ -1,0 +1,42 @@
+
+Reading: /tmp/pkg/_work/Scored_Output/Food_Companies_Disclosure_Scores.xlsx
+  Companies : 20
+  FY labels : ['FY 2020-21', 'FY 2021-22', 'FY 2022-23', 'FY 2023-24', 'FY 2024-25']
+  Total rows: 14,000
+
+── 1. Company-Wise ──
+  Saved → Result/1_Company_Wise/01_all_companies_trend.png
+  Saved → Result/1_Company_Wise/02_company_fy_heatmap.png
+  Saved → Result/1_Company_Wise/02b_company_fy_heatmap_with_delta.png
+  Saved → Result/1_Company_Wise/03_fy21_vs_fy25_scatter.png
+  Saved → Result/1_Company_Wise/04_score_gain_fy21_to_fy25.png
+  Saved → Result/1_Company_Wise/05_individual_company_sparklines.png
+
+── 2. Indicator Type-Wise ──
+  Saved → Result/2_Indicator_Type_Wise/01_indicator_type_trend.png
+  Saved → Result/2_Indicator_Type_Wise/02_indicator_type_grouped_bar.png
+  Saved → Result/2_Indicator_Type_Wise/03_indicator_type_company_heatmap.png
+  Saved → Result/2_Indicator_Type_Wise/04_indicator_type_stacked_area.png
+  Saved → Result/2_Indicator_Type_Wise/05_indicator_scatter_by_type.png
+
+── 3. Section-Wise ──
+  Saved → Result/3_Section_Wise/01_section_trend.png
+  Saved → Result/3_Section_Wise/02_section_fy_heatmap.png
+  Saved → Result/3_Section_Wise/03_section_company_heatmap.png
+  Saved → Result/3_Section_Wise/04_section_grouped_bar.png
+  Saved → Result/3_Section_Wise/05_section_company_small_multiples.png
+
+── 4. Subsection-Wise ──
+  Saved → Result/4_Subsection_Wise/01_subsection_fy_heatmap.png
+  Saved → Result/4_Subsection_Wise/02_subsection_trend_lines.png
+  Saved → Result/4_Subsection_Wise/03_subsection_scatter_by_section.png
+  Saved → Result/4_Subsection_Wise/04_top9_subsection_sparklines.png
+  Saved → Result/4_Subsection_Wise/05_subsection_company_heatmap.png
+
+═══════════════════════════════════════════════════════
+✅  All charts saved under:
+   Result/1_Company_Wise                     (6 charts)
+   Result/2_Indicator_Type_Wise              (5 charts)
+   Result/3_Section_Wise                     (5 charts)
+   Result/4_Subsection_Wise                  (5 charts)
+═══════════════════════════════════════════════════════

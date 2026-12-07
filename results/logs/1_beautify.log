@@ -1,0 +1,25 @@
+Reading: /tmp/pkg/_work/Indicator_data_of_food_companies.xlsx
+  Companies found : 20
+  [01/20] Building tab: Britannia
+  [02/20] Building tab: Nestle
+  [03/20] Building tab: AWL
+  [04/20] Building tab: Patanjali food
+  [05/20] Building tab: VBL
+  [06/20] Building tab: TCP
+  [07/20] Building tab: GODREJAGRO
+  [08/20] Building tab: LTFOOD
+  [09/20] Building tab: HAP
+  [10/20] Building tab: JUBLIENTFOODS
+  [11/20] Building tab: AVANTIFEEDS
+  [12/20] Building tab: KRBL
+  [13/20] Building tab: BALCHINI
+  [14/20] Building tab: ITC
+  [15/20] Building tab: HUL
+  [16/20] Building tab: Marico
+  [17/20] Building tab: Dabur
+  [18/20] Building tab: Venky's
+  [19/20] Building tab: Bikaji foods
+  [20/20] Building tab: Prataap snacks
+
+✅  Saved → /tmp/pkg/_work/Scored_Output/Food_Companies_Beautified.xlsx
+   Tabs : 20 company sheets

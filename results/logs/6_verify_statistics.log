@@ -1,0 +1,41 @@
+n firms joined: 20
+--- Pearson / Spearman
+lrev~s22                   n=20 r=0.538 p=0.014 CI95=(0.12, 0.79)  rho=0.581 p=0.007
+cap~s22                    n=20 r=0.570 p=0.009 CI95=(0.17, 0.81)  rho=0.676 p=0.001
+mnc~s22                    n=20 r=-0.202 p=0.394 CI95=(-0.59, 0.26)  rho=-0.012 p=0.961
+lrev~s25                   n=20 r=0.297 p=0.204 CI95=(-0.17, 0.65)  rho=0.305 p=0.190
+cap~s25                    n=20 r=0.389 p=0.090 CI95=(-0.06, 0.71)  rho=0.283 p=0.227
+mnc~s25                    n=20 r=0.130 p=0.585 CI95=(-0.33, 0.54)  rho=0.112 p=0.639
+lrev~l25                   n=20 r=0.313 p=0.180 CI95=(-0.15, 0.66)  rho=0.385 p=0.094
+cap~l25                    n=20 r=0.409 p=0.073 CI95=(-0.04, 0.72)  rho=0.341 p=0.142
+mnc~l25                    n=20 r=0.145 p=0.542 CI95=(-0.32, 0.55)  rho=0.083 p=0.728
+lrev~gain                  n=20 r=0.284 p=0.226 CI95=(-0.18, 0.65)  rho=0.305 p=0.191
+cap~gain                   n=20 r=0.282 p=0.228 CI95=(-0.18, 0.64)  rho=0.264 p=0.260
+mnc~gain                   n=20 r=0.018 p=0.941 CI95=(-0.43, 0.46)  rho=-0.010 p=0.966
+--- Kruskal-Wallis
+s22 by c25  H=9.07 p=0.011 {'Large': (47.5, 8), 'Mid': (20.4, 2), 'Small': (18.3, 10)}
+s22 by mnc  H=0.00 p=0.959 {'0.0': (33.0, 15), '1.0': (21.8, 5)}
+s22 by biz  H=3.73 p=0.444 {'Packaged Foods': (21.3, 6), 'Edible Oils & Agri': (32.6, 4), 'Beverages': (20.4, 1), 'Rice & Staples': (20.4, 2), 'QSR': (20.4, 1), 'Poultry & Seafood': (20.4, 2), 'Sugar & Ethanol': (20.4, 1), 'Diversified FMCG': (67.5, 3)}
+s25 by c25  H=2.48 p=0.290 {'Large': (93.3, 8), 'Mid': (81.1, 2), 'Small': (82.6, 10)}
+s25 by mnc  H=0.24 p=0.626 {'0.0': (85.7, 15), '1.0': (89.6, 5)}
+s25 by biz  H=4.75 p=0.314 {'Packaged Foods': (83.6, 6), 'Edible Oils & Agri': (84.5, 4), 'Beverages': (89.3, 1), 'Rice & Staples': (90.7, 2), 'QSR': (92.1, 1), 'Poultry & Seafood': (70.0, 2), 'Sugar & Ethanol': (97.9, 1), 'Diversified FMCG': (97.9, 3)}
+l25 by c25  H=3.36 p=0.186 {'Large': (81.7, 8), 'Mid': (42.3, 2), 'Small': (46.7, 10)}
+l25 by mnc  H=0.13 p=0.718 {'0.0': (56.9, 15), '1.0': (70.3, 5)}
+l25 by biz  H=5.79 p=0.215 {'Packaged Foods': (51.3, 6), 'Edible Oils & Agri': (52.6, 4), 'Beverages': (74.4, 1), 'Rice & Staples': (69.2, 2), 'QSR': (76.9, 1), 'Poultry & Seafood': (7.7, 2), 'Sugar & Ethanol': (94.9, 1), 'Diversified FMCG': (95.7, 3)}
+--- Sensitivity: early adopters (ITC, Dabur, AWL) excluded, n=17
+excl lrev~s22              n=17 r=0.344 p=0.177 CI95=(-0.16, 0.71)  rho=0.356 p=0.161
+excl cap~s22               n=17 r=0.461 p=0.063 CI95=(-0.03, 0.77)  rho=0.534 p=0.027
+FY22 mean 20.7 FY23 mean 83.2
+--- Sensitivity: blank (N/A) cells excluded instead of scored 0
+FY21 mean 21.5 FY22 mean 31.7
+--- Group means by market-cap class, FY21..FY25
+Large 8 [20.4, 47.5, 90.4, 92.8, 93.3] sd [10.8, 31.9, 13.6, 9.6, 9.3]
+Mid 2 [20.4, 20.4, 77.5, 77.1, 81.1] sd [0.0, 0.0, 10.6, 10.1, 15.7]
+Small 10 [18.3, 18.3, 80.6, 78.8, 82.6] sd [6.4, 6.4, 14.0, 14.0, 14.3]
+--- Power for n=20 (two-sided alpha .05, Fisher z)
+true r=0.3: power=0.25
+true r=0.4: power=0.42
+true r=0.5: power=0.62
+true r=0.59: power=0.80
+--- FY25 clusters
+total<=72: 7 | tot>=95 & lead>=90: ['Britannia', 'Nestle', 'GODREJAGRO', 'LTFOOD', 'BALCHINI', 'ITC', 'HUL', 'Dabur', 'Bikaji foods']

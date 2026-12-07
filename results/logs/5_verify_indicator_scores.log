@@ -1,0 +1,52 @@
+indicators 140 {'Essential': 65, 'Leadership': 39, 'General': 24, 'Process': 12} sections {'C': 102, 'A': 24, 'B': 12, nan: 2}
+blank cells AWL [140, 0, 0, 0, 0]
+blank cells Bikaji foods [140, 140, 0, 0, 0]
+                FY21  FY22   FY23   FY24   FY25
+Britannia       38.6  39.3   69.6   97.5   97.5
+Nestle          27.5  27.5  100.0   97.9   97.9
+AWL              0.0  70.0   70.0   71.4   71.4
+Patanjali food  20.4  20.4   70.0   70.0   70.0
+VBL             20.4  20.4   85.7   85.7   89.3
+TCP             20.4  20.4   70.0   70.0   70.0
+GODREJAGRO      19.6  19.6   89.3  100.0  100.0
+LTFOOD          20.4  20.4  100.0   99.3   97.9
+HAP             20.4  20.4   68.6   68.6   68.6
+JUBLIENTFOODS   20.4  20.4   85.0   84.3   92.1
+AVANTIFEEDS     20.4  20.4   70.0   70.0   70.0
+KRBL            20.4  20.4   71.4   72.1   83.6
+BALCHINI        20.4  20.4  100.0   70.0   97.9
+ITC             16.1  99.3   99.3   97.1   97.1
+HUL             20.4  20.4  100.0   98.6   98.6
+Marico          20.4  20.4   98.6   96.4   96.4
+Dabur           20.4  82.9  100.0   97.9   97.9
+Venky's         20.4  20.4   70.0   70.0   70.0
+Bikaji foods     0.0   0.0   96.4   97.9   97.9
+Prataap snacks  20.4  20.4   70.0   70.0   70.0
+mean [19.34, 30.16, 84.2, 84.23, 86.7] sd [7.98, 24.6, 13.94, 13.58, 13.1]
+min [0.0, 0.0, 68.6, 68.6, 68.6] max [38.6, 99.3, 100.0, 100.0, 100.0]
+gain FY21-FY25 67.36 share in FY22->23 0.802
+--- mean indicator score (0-1) by type and year
+General [0.489, 0.584, 1.0, 1.0, 1.0]
+Process [0.452, 0.573, 0.994, 0.996, 0.996]
+Essential [0.118, 0.249, 0.952, 0.947, 0.953]
+Leadership [0.058, 0.131, 0.514, 0.523, 0.603]
+--- by subsection (mean 0-1) FY21..FY25
+Details of the listed entity                  n= 13 [np.float64(0.62), np.float64(0.7), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Products/services                             n=  2 [np.float64(0.4), np.float64(0.5), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Operations                                    n=  1 [np.float64(0.9), np.float64(0.95), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Operations - Markets served                   n=  1 [np.float64(0.9), np.float64(0.95), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Employees                                     n=  3 [np.float64(0.01), np.float64(0.16), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Holding, Subsidiary Companies                 n=  1 [np.float64(0.05), np.float64(0.2), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+CSR Details                                   n=  1 [np.float64(0.9), np.float64(0.95), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Transparency and Disclosures                  n=  2 [np.float64(0.02), np.float64(0.18), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Policy and management processes               n=  6 [np.float64(0.83), np.float64(0.93), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+Governance, leadership & oversight            n=  6 [np.float64(0.07), np.float64(0.21), np.float64(0.99), np.float64(0.99), np.float64(0.99)]
+P1 - Governance                               n=  9 [np.float64(0.12), np.float64(0.24), np.float64(0.88), np.float64(0.88), np.float64(0.9)]
+P2 - Product Safety                           n=  9 [np.float64(0.04), np.float64(0.15), np.float64(0.72), np.float64(0.72), np.float64(0.76)]
+P3 - Employee Well-being                      n= 21 [np.float64(0.03), np.float64(0.15), np.float64(0.85), np.float64(0.86), np.float64(0.89)]
+P4 - Stakeholders                             n=  5 [np.float64(0.23), np.float64(0.33), np.float64(0.67), np.float64(0.7), np.float64(0.79)]
+P5 - Human Rights                             n= 15 [np.float64(0.12), np.float64(0.22), np.float64(0.82), np.float64(0.83), np.float64(0.87)]
+P6 - Environment                              n= 21 [np.float64(0.05), np.float64(0.18), np.float64(0.76), np.float64(0.76), np.float64(0.77)]
+P7 - Policy Advocacy                          n=  3 [np.float64(0.57), np.float64(0.63), np.float64(0.83), np.float64(0.82), np.float64(0.86)]
+P8 - Inclusive Growth                         n= 10 [np.float64(0.02), np.float64(0.12), np.float64(0.68), np.float64(0.69), np.float64(0.74)]
+P9 - Consumer Value                           n= 11 [np.float64(0.17), np.float64(0.26), np.float64(0.78), np.float64(0.75), np.float64(0.79)]

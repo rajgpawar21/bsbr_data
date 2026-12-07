@@ -1,0 +1,52 @@
+
+============================================================
+  BRSR Correlation & Regression Analysis  (v2)
+============================================================
+
+[1/7] Loading firm data from firm_data.xlsx …
+      20 companies loaded.
+[2/7] Loading disclosure scores …
+      Total scores: 20 companies × 5 FYs
+      Leadership scores: 20 companies × 5 FYs
+[3/7] Building analysis dataset …
+      ⚠  5 companies changed cap class across FYs:
+         Patanjali food: ['Small', 'Mid', 'Mid', 'Large', 'Mid']
+         HAP: ['Mid', 'Mid', 'Mid', 'Small', 'Small']
+         JUBLIENTFOODS: ['Large', 'Large', 'Mid', 'Mid', 'Mid']
+         BALCHINI: ['Small', 'Mid', 'Mid', 'Small', 'Small']
+         Bikaji foods: [nan, nan, 'Mid', 'Small', 'Small']
+[4/7] Running correlations …
+[5/7] Generating figures …
+  [fig1] correlation heatmap
+  [fig2] correlation by target
+  [fig3] scatter matrix
+  [fig4] group boxplots
+  [fig5] trajectories by cap class
+Saved → /tmp/pkg/_work/Analysis_Output/fig6_final_clean.png
+[6/7] Saving text report and Excel output …
+  [report] brsr_analysis_report.txt
+  [xlsx]   brsr_analysis_output.xlsx
+
+[7/7] Done.
+
+============================================================
+  VERDICT SUMMARY  (Pearson r, FY25 Total Score)
+============================================================
+  ln(Revenue FY25)              r=+0.297  p=0.2039  →  ○    Not significant
+  Market Cap (ordinal)          r=+0.389  p=0.0900  →  ◑    Marginal (p<0.10)
+  MNC Status                    r=+0.130  p=0.5850  →  ○    Not significant
+
+  VERDICT SUMMARY  (Pearson r, FY25 Leadership Score)
+============================================================
+  ln(Revenue FY25)              r=+0.313  p=0.1797  →  ○    Not significant
+  Market Cap (ordinal)          r=+0.409  p=0.0734  →  ◑    Marginal (p<0.10)
+  MNC Status                    r=+0.145  p=0.5425  →  ○    Not significant
+
+  VERDICT SUMMARY  (Pearson r, Pre-mandate FY22 Score)
+============================================================
+  ln(Revenue FY25)              r=+0.538  p=0.0145  →  ★★   Significant, moderate effect
+  Market Cap (ordinal)          r=+0.570  p=0.0087  →  ★★★  Highly significant, strong effect
+  MNC Status                    r=-0.202  p=0.3940  →  ○    Not significant
+
+  Output files in: /tmp/pkg/_work/Analysis_Output
+
